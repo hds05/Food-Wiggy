@@ -4,12 +4,12 @@ function Footer() {
     return (
 
 
-        <footer class="bg-neutral-primary-soft">
+        <footer class=" shadow-[0px_-1px_10px_black] bg-gray-900 text-white">
             <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
                 <div class="md:flex md:justify-between">
                     <div class="mb-6 md:mb-0">
-                        <a href="https://flowbite.com/" class="flex items-center">
-                            <img src="food-wiggy.png" class="w-[150px] me-3" alt="FlowBite Logo" />
+                        <a href="/" className="flex items-center ">
+                            <img src="food-wiggy.png" class="w-[150px] me-3 rounded-2xl overflow-hidden" alt="FlowBite Logo" />
                             {/* <span class="text-heading self-center text-2xl font-semibold whitespace-nowrap text-orange-600">FoodWiggy</span> */}
                         </a>
                     </div>

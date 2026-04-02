@@ -5,13 +5,15 @@ import heroImg from './assets/hero.png'
 import './App.css'
 import Header from './Components/Header'
 import Footer from './Components/Footer'
+import Body from './Components/Body'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-      <Header /> 
+      <Header />
+      <Body /> 
       <Footer />
     </>
   )
